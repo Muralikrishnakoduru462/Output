@@ -1,0 +1,30 @@
+.empty-state-illustration-zone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 0;
+}
+
+.vector-graphic-circle-frame {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background-color: #ebf8ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  border: 1px dashed #bee3f8;
+}
+
+.vector-center-icon {
+  font-size: 36px;
+  color: #3182ce;
+}
+
+.empty-state-instructions-text {
+  color: #718096;
+  font-size: 14px;
+  font-weight: 400;
+}

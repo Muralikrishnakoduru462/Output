@@ -1,0 +1,62 @@
+.table-responsive-wrapper {
+  overflow-x: auto;
+}
+
+.tabular-grid-structure {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.grid-header-cell-element {
+  padding: 14px 16px;
+  font-size: 13px;
+  color: #4a5568;
+  font-weight: 600;
+  background-color: #f7fafc;
+  border-bottom: 2px solid #edf2f7;
+}
+
+.grid-table-body-row-line {
+  border-bottom: 1px solid #edf2f7;
+}
+
+.grid-table-body-row-line:hover {
+  background-color: #f8fafc;
+}
+
+.grid-body-cell-element {
+  padding: 14px 16px;
+  font-size: 13px;
+  color: #2d3748;
+}
+
+.monospace-text {
+  font-family: monospace;
+  letter-spacing: 0.5px;
+}
+
+.access-text-normal {
+  font-size: 13px;
+  color: #2d3748;
+  font-weight: 400;
+}
+
+.actions-cell-flex {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.inline-action-modify-trigger {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  padding: 2px;
+  transition: transform 0.1s ease;
+}
+
+.inline-action-modify-trigger:hover {
+  transform: scale(1.15);
+}
